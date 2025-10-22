@@ -59,9 +59,9 @@ Each member contributed to different components of the network implementation an
 
 1.  Clone the GitHub repository:
     ```bash
-    git clone [repository_url] 
+    git clone https://github.com/KINGSTING/csc173_Activity_01_Neural_Network_from_Scratch.git 
     ```
-    *(Please replace `[repository_url]` with the actual URL)*
+    *(Please replace `https://github.com/KINGSTING/csc173_Activity_01_Neural_Network_from_Scratch.git` with the actual URL)*
 2.  Ensure you have the necessary libraries installed (`ucimlrepo`, `numpy`, `pandas`, `matplotlib`, `seaborn`). You can use the `pip install` command provided in the notebook.
 3.  Open the Jupyter notebook (`CSC173_Activity1.ipynb`) in an environment like Jupyter Lab, VS Code, or Google Colab.
 4.  Run all cells sequentially.
